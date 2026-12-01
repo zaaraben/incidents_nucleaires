@@ -1,8 +1,8 @@
 {
-  "mois_publications": "2026-09",
-  "source": "20261031_incidents_nucleaires.xlsx",
-  "date_traitement": "2026-11-02",
-  "nb_incidents_affiches": 7,
+  "mois_publications": "2026-10",
+  "source": "20261201_incidents_nucleaires.xlsx",
+  "date_traitement": "2026-12-01",
+  "nb_incidents_affiches": 9,
   "centrales_inconnues": [],
   "alertes": []
 }

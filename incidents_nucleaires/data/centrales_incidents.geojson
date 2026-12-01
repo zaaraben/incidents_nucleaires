@@ -1,10 +1,10 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": "2026-11-02T18:03:10",
+    "generated": "2026-12-01T21:01:46",
     "nb_sites": 18,
-    "nb_incidents_affiches": 7,
-    "nb_total_incidents": 2879
+    "nb_incidents_affiches": 9,
+    "nb_total_incidents": 2887
   },
   "features": [
     {
@@ -12,61 +12,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.135,
-          51.014444
+          4.756667,
+          44.633056
         ]
       },
       "properties": {
-        "nom_site": "Gravelines",
+        "nom_site": "Cruas",
         "nb_incidents_affiches": 2,
-        "nb_total_incidents": 294,
+        "nb_total_incidents": 246,
         "ines_max": 1,
         "a_des_incidents": true,
-        "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/hauts-de-france/centrale-nucleaire-de-gravelines/avis-d-incidents#active-tab",
+        "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/auvergne-rhone-alpes/centrale-nucleaire-de-cruas-meysse/avis-d-incidents#active-tab",
         "incidents": [
           {
             "niveau_ines": 1,
-            "date_incident": "2026-10-19",
-            "date_declaration": "2026-10-22",
-            "date_publication": "2026-10-28",
-            "description": "Non-respect d’une mesure compensatoire associée à une modification temporaire des règles générales d’exploitation",
-            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/non-respect-d-une-mesure-compensatoire-associee-a-une-modification-temporaire-des-rge"
+            "date_incident": "2026-11-07",
+            "date_declaration": "2026-11-10",
+            "date_publication": "2026-11-19",
+            "description": "Superposition de deux assemblages de combustible dans un alvéole de la piscine d’entreposage du combustible",
+            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/superposition-de-deux-assemblages-de-combustible-dans-un-alveole"
           },
           {
             "niveau_ines": 1,
-            "date_incident": "2026-10-07",
-            "date_declaration": "2026-10-12",
-            "date_publication": "2026-10-23",
-            "description": "Indisponibilité d’un groupe électrogène de secours à moteur diesel du réacteur 3 de la centrale nucléaire de Gravelines",
-            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/indisponibilite-d-un-groupe-electrogene-de-secours-a-moteur-diesel3"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.731389,
-          44.330833
-        ]
-      },
-      "properties": {
-        "nom_site": "Tricastin",
-        "nb_incidents_affiches": 1,
-        "nb_total_incidents": 205,
-        "ines_max": 0,
-        "a_des_incidents": true,
-        "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/auvergne-rhone-alpes/centrale-nucleaire-du-tricastin/avis-d-incidents#active-tab",
-        "incidents": [
-          {
-            "niveau_ines": 0,
-            "date_incident": "2026-09-18",
-            "date_declaration": "2026-10-13",
-            "date_publication": "2026-10-23",
-            "description": "Détection de tritium dans la nappe souterraine interne du site",
-            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/detection-de-tritium-dans-la-nappe-souterraine-interne-du-site"
+            "date_incident": "2026-10-31",
+            "date_declaration": "2026-11-12",
+            "date_publication": "2026-11-19",
+            "description": "Indisponibilité prolongée d’une chaîne de mesure de la puissance nucléaire du réacteur",
+            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/indisponibilite-prolongee-d-une-chaine-de-mesure-de-la-puissance-nucleaire-du-reacteur"
           }
         ]
       }
@@ -90,11 +62,11 @@
         "incidents": [
           {
             "niveau_ines": 1,
-            "date_incident": "2026-10-01",
-            "date_declaration": "2026-10-09",
-            "date_publication": "2026-10-22",
-            "description": "Non-respect des règles générales d’exploitation concernant la conduite à tenir à la suite de l’indisponibilité d’un matériel",
-            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/non-respect-des-rge-concernant-la-conduite-a-tenir-a-la-suite-de-l-indisponibilite-d-un-materiel"
+            "date_incident": null,
+            "date_declaration": "2026-11-03",
+            "date_publication": "2026-11-19",
+            "description": "Détection tardive d’un écart de conformité relatif au contrôle-commande du réacteur EPR de Flamanville",
+            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/detection-tardive-d-un-ecart-de-conformite-relatif-au-controle-commande"
           }
         ]
       }
@@ -104,25 +76,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.756667,
-          44.633056
+          1.211944,
+          49.976111
         ]
       },
       "properties": {
-        "nom_site": "Cruas",
+        "nom_site": "Penly",
         "nb_incidents_affiches": 1,
-        "nb_total_incidents": 244,
+        "nb_total_incidents": 83,
         "ines_max": 1,
         "a_des_incidents": true,
-        "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/auvergne-rhone-alpes/centrale-nucleaire-de-cruas-meysse/avis-d-incidents#active-tab",
+        "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/normandie/centrale-nucleaire-de-penly/avis-d-incidents#active-tab",
         "incidents": [
           {
             "niveau_ines": 1,
-            "date_incident": "2026-09-25",
-            "date_declaration": "2026-09-29",
-            "date_publication": "2026-10-14",
-            "description": "Détection tardive du dépassement d’un critère de débit de fuite du circuit primaire",
-            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/detection-tardive-du-depassement-d-un-critere-de-debit-de-fuite-du-circuit-primaire"
+            "date_incident": "2026-08-03",
+            "date_declaration": "2026-11-13",
+            "date_publication": "2026-11-19",
+            "description": "Reclassement d’un évènement significatif pour la sûreté relatif à la détection tardive de l’indisponibilité d’un équipement du contrôle-commande du réacteur 1",
+            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/reclassement-d-un-evenement-significatif-pour-la-surete"
           }
         ]
       }
@@ -138,19 +110,27 @@
       },
       "properties": {
         "nom_site": "Cattenom",
-        "nb_incidents_affiches": 1,
-        "nb_total_incidents": 216,
+        "nb_incidents_affiches": 2,
+        "nb_total_incidents": 218,
         "ines_max": 1,
         "a_des_incidents": true,
         "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/grand-est/centrale-nucleaire-de-cattenom/avis-d-incidents#active-tab",
         "incidents": [
           {
             "niveau_ines": 1,
-            "date_incident": "2026-09-27",
-            "date_declaration": "2026-10-05",
-            "date_publication": "2026-10-09",
-            "description": "Erreur de réglage des soupapes du circuit de réfrigération à l’arrêt du réacteur 3",
-            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/erreur-de-reglage-des-soupapes-du-circuit-de-refrigeration-a-l-arret-du-reacteur-3"
+            "date_incident": "2026-11-06",
+            "date_declaration": "2026-11-10",
+            "date_publication": "2026-11-13",
+            "description": "Démarrage de deux groupes électrogènes de secours du réacteur 3 provoqué par la perte de la connexion au réseau électrique externe du réacteur 1",
+            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/demarrage-de-deux-groupes-electrogenes-de-secours-du-reacteur-3"
+          },
+          {
+            "niveau_ines": 1,
+            "date_incident": null,
+            "date_declaration": "2026-05-13",
+            "date_publication": "2026-11-13",
+            "description": "Non-respect des règles générales d’exploitation relatives à la fermeture d’un sas d’accès à l’espace entre-enceinte",
+            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/non-respect-des-rge-relatives-a-la-fermeture-d-un-sas-d-acces-a-l-espace-entre-enceinte"
           }
         ]
       }
@@ -160,25 +140,81 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          1.583611,
-          47.723889
+          2.135,
+          51.014444
         ]
       },
       "properties": {
-        "nom_site": "Saint-Laurent",
+        "nom_site": "Gravelines",
         "nb_incidents_affiches": 1,
-        "nb_total_incidents": 92,
+        "nb_total_incidents": 295,
         "ines_max": 1,
         "a_des_incidents": true,
-        "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/centre-val-de-loire/centrale-nucleaire-de-saint-laurent-des-eaux/avis-d-incidents#active-tab",
+        "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/hauts-de-france/centrale-nucleaire-de-gravelines/avis-d-incidents#active-tab",
         "incidents": [
           {
             "niveau_ines": 1,
-            "date_incident": "2026-08-25",
-            "date_declaration": "2026-09-18",
-            "date_publication": "2026-10-09",
-            "description": "Blocage en position fermée d’une soupape sur la ligne d’injection d’eau des joints des pompes primaires",
-            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/soupape-sur-la-ligne-d-injection-d-eau-des-joints-des-pompes-primaires"
+            "date_incident": "2026-10-21",
+            "date_declaration": "2026-10-30",
+            "date_publication": "2026-11-13",
+            "description": "Non-respect des règles générales d’exploitation du réacteur 3 de la centrale nucléaire de Gravelines",
+            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/non-respect-des-regles-generales-d-exploitation-du-reacteur-32"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.790556,
+          50.09
+        ]
+      },
+      "properties": {
+        "nom_site": "Chooz B",
+        "nb_incidents_affiches": 1,
+        "nb_total_incidents": 120,
+        "ines_max": 1,
+        "a_des_incidents": true,
+        "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/grand-est/centrale-nucleaire-de-chooz-b/avis-d-incidents#active-tab",
+        "incidents": [
+          {
+            "niveau_ines": 1,
+            "date_incident": "2026-10-05",
+            "date_declaration": "2026-10-29",
+            "date_publication": "2026-11-10",
+            "description": "Indisponibilité prolongée d’un groupe froid participant à la ventilation de la salle de commande du réacteur 2",
+            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/indisponibilite-prolongee-d-un-groupe-froid-participant-a-la-ventilation-de-la-salle-de-commande"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.635278,
+          49.857778
+        ]
+      },
+      "properties": {
+        "nom_site": "Paluel",
+        "nb_incidents_affiches": 1,
+        "nb_total_incidents": 207,
+        "ines_max": 1,
+        "a_des_incidents": true,
+        "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/normandie/centrale-nucleaire-de-paluel/avis-d-incidents#active-tab",
+        "incidents": [
+          {
+            "niveau_ines": 1,
+            "date_incident": "2026-10-27",
+            "date_declaration": "2026-10-30",
+            "date_publication": "2026-11-10",
+            "description": "Sortie du domaine de fonctionnement autorisé du réacteur",
+            "url_incident": "https://reglementation-controle.asnr.fr/controle/actualites-du-controle/installations-nucleaires/avis-d-incident-des-installations-nucleaires/sortie-du-domaine-de-fonctionnement-autorise-du-reacteur"
           }
         ]
       }
@@ -264,25 +300,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          4.790556,
-          50.09
-        ]
-      },
-      "properties": {
-        "nom_site": "Chooz B",
-        "nb_incidents_affiches": 0,
-        "nb_total_incidents": 119,
-        "ines_max": 0,
-        "a_des_incidents": false,
-        "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/grand-est/centrale-nucleaire-de-chooz-b/avis-d-incidents#active-tab",
-        "incidents": []
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           0.652778,
           46.456667
         ]
@@ -359,44 +376,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          0.635278,
-          49.857778
-        ]
-      },
-      "properties": {
-        "nom_site": "Paluel",
-        "nb_incidents_affiches": 0,
-        "nb_total_incidents": 206,
-        "ines_max": 0,
-        "a_des_incidents": false,
-        "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/normandie/centrale-nucleaire-de-paluel/avis-d-incidents#active-tab",
-        "incidents": []
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          1.211944,
-          49.976111
-        ]
-      },
-      "properties": {
-        "nom_site": "Penly",
-        "nb_incidents_affiches": 0,
-        "nb_total_incidents": 82,
-        "ines_max": 0,
-        "a_des_incidents": false,
-        "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/normandie/centrale-nucleaire-de-penly/avis-d-incidents#active-tab",
-        "incidents": []
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           4.755278,
           45.404444
         ]
@@ -408,6 +387,44 @@
         "ines_max": 0,
         "a_des_incidents": false,
         "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/auvergne-rhone-alpes/centrale-nucleaire-de-saint-alban/avis-d-incidents#active-tab",
+        "incidents": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.583611,
+          47.723889
+        ]
+      },
+      "properties": {
+        "nom_site": "Saint-Laurent",
+        "nb_incidents_affiches": 0,
+        "nb_total_incidents": 92,
+        "ines_max": 0,
+        "a_des_incidents": false,
+        "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/centre-val-de-loire/centrale-nucleaire-de-saint-laurent-des-eaux/avis-d-incidents#active-tab",
+        "incidents": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.731389,
+          44.330833
+        ]
+      },
+      "properties": {
+        "nom_site": "Tricastin",
+        "nb_incidents_affiches": 0,
+        "nb_total_incidents": 205,
+        "ines_max": 0,
+        "a_des_incidents": false,
+        "url_asnr": "https://reglementation-controle.asnr.fr/controle/l-asnr-en-region/auvergne-rhone-alpes/centrale-nucleaire-du-tricastin/avis-d-incidents#active-tab",
         "incidents": []
       }
     }
