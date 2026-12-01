@@ -177,7 +177,11 @@ def lire_incidents(xls: pd.ExcelFile) -> pd.DataFrame:
     df = df[df["nom_site"].notna() & (df["nom_site"] != "nom_site")].copy()
     df["niveau_ines"] = pd.to_numeric(df["niveau_ines"], errors="coerce")
     for col in ["date_releve", "date_incident", "date_declaration", "date_publication"]:
-        df[col] = df[col].apply(to_iso_date)
+        # apply() sur une colonne numérique retransforme les None en NaN (float),
+        # et NaN est « truthy » : on force object et on rétablit None pour que les
+        # garde-fous « if r.date_... » sautent bien les dates absentes.
+        serie = df[col].apply(to_iso_date)
+        df[col] = serie.astype(object).where(serie.notna(), None)
     df["description"] = df["description"].apply(texte_brut)
     df["hyperlien"] = df["hyperlien"].apply(texte_brut)
     return df.reset_index(drop=True)
